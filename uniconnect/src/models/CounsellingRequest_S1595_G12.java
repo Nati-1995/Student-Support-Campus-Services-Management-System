@@ -19,7 +19,7 @@ public class CounsellingRequest_S1595_G12 extends ServiceRequest_S1595_G12 {
      * Automatically sets high priority if marked as urgent
      */
     public CounsellingRequest_S1595_G12(String studentID, String description, String priority,
-                             String contactEmail, String sessionType, boolean isUrgent) {
+                             String contactEmail, String sessionType, boolean isUrgent) { // revised after testing
         super(studentID, "Counselling", description, priority, contactEmail);
         this.sessionType = sessionType;
         this.isUrgent = isUrgent;
