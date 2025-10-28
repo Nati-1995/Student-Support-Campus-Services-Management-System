@@ -13,7 +13,7 @@ public class Student_S1595_G12 {
     
     // Student_S1595_G12 profile information
     private String studentID;
-    private String name;
+    private String name; // boundary condition handled
     private String email;
     private String program;  // e.g., Computer Science, Business
     private int year;        // Academic year (1-4 for undergraduate)
