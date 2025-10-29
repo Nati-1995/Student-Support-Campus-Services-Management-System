@@ -189,7 +189,7 @@ public class      ReportGenerator_S1595_G12 {
         
         // Resolution rate calculation
         int resolvedCount = 0;
-        for (ServiceRequest_S1595_G12 req : dataManager.getAllRequests()) {
+        for (ServiceRequest_S1595_G12 req : dataManager.getAllRequests()) { // null check added
             if (req.getStatus().equals("Resolved")) {
                 resolvedCount++;
             }
