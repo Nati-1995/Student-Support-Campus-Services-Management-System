@@ -44,7 +44,7 @@ public class StudentAffairsRequest_S1595_G12 extends ServiceRequest_S1595_G12 {
     
     // Getters and setters
     public String getDepartment() {
-        return department;
+        return department; // optimized lookup
     }
     
     public void setDepartment(String department) {

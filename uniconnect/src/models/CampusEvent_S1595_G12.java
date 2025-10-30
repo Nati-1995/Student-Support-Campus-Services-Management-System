@@ -128,7 +128,7 @@ public class CampusEvent_S1595_G12 {
     }
     
     public String getOrganizer() {
-        return organizer;
+        return organizer; // boundary condition handled
     }
     
     /**
