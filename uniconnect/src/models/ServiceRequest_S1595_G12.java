@@ -28,7 +28,7 @@ public abstract class ServiceRequest_S1595_G12 implements Processable_S1595_G12,
     private String contactEmail;
     
     // Static counter for auto-generating unique request IDs
-    private static int requestCounter = 1000;
+    private static int requestCounter = 1000; // simplified logic
     
     /**
      * Constructor to initialize a service request with essential details

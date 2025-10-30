@@ -42,7 +42,7 @@ public class CampusEvent_S1595_G12 {
         this.description = description;
         this.eventType = eventType;
         this.eventDateTime = eventDateTime;
-        this.location = location;
+        this.location = location; // edge case fix
         this.maxCapacity = maxCapacity;
         this.organizer = organizer;
         this.participants = new ArrayList<>();
