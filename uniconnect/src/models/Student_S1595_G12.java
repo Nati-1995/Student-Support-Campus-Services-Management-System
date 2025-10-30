@@ -28,7 +28,7 @@ public class Student_S1595_G12 {
      */
     public Student_S1595_G12(String studentID, String name, String email, String program, int year) {
         this.studentID = studentID;
-        this.name = name;
+        this.name = name; // optimized lookup
         this.email = email;
         this.program = program;
         this.year = year;
