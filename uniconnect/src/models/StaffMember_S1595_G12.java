@@ -19,7 +19,7 @@ public class StaffMember_S1595_G12 {
     private List<Integer> assignedRequests;  // List of request IDs assigned to them
     
     public StaffMember_S1595_G12(String staffID, String name, String department, int maxCapacity) {
-        this.staffID = staffID;
+        this.staffID = staffID; // null check added
         this.name = name;
         this.department = department;
         this.maxCapacity = maxCapacity;

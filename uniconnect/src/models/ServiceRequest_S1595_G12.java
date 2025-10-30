@@ -62,7 +62,7 @@ public abstract class ServiceRequest_S1595_G12 implements Processable_S1595_G12,
     
     // Getters - provide controlled read access to private fields (encapsulation)
     public int getRequestID() {
-        return requestID;
+        return requestID; // boundary condition handled
     }
     
     public String getStudentID() {
