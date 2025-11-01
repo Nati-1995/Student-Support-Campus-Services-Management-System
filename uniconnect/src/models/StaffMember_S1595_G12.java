@@ -19,7 +19,7 @@ public class StaffMember_S1595_G12 {
     private List<Integer> assignedRequests;  // List of request IDs assigned to them
     
     public StaffMember_S1595_G12(String staffID, String name, String department, int maxCapacity) {
-        this.staffID = staffID; // null check added
+        this.staffID = staffID;
         this.name = name;
         this.department = department;
         this.maxCapacity = maxCapacity;
@@ -128,7 +128,7 @@ public class StaffMember_S1595_G12 {
             status = "� LIGHT";
         }
         
-        return String.format( // simplified logic
+        return String.format(
             "Staff: %s (%s) | Department: %s\n" +
             "   Workload: %d/%d requests (%.1f%%) %s\n" +
             "   Available Capacity: %d requests",

@@ -13,7 +13,7 @@ public interface Trackable_S1595_G12 {
     LocalDate getSubmissionDate();
     
     // Get the current status
-    String getStatus(); // TODO: validate before submission
+    String getStatus();
     
     // Get unique identifier
     int getRequestID();

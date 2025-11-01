@@ -20,7 +20,7 @@ public class InvalidStatusException_S1595_G12 extends Exception {
      * Constructor with message and cause
      * Allows exception chaining for better debugging
      */
-    public InvalidStatusException_S1595_G12(String message, Throwable cause) { // boundary condition handled
+    public InvalidStatusException_S1595_G12(String message, Throwable cause) {
         super(message, cause);
     }
 }

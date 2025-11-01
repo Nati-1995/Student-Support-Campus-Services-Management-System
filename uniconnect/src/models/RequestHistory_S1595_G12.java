@@ -59,7 +59,7 @@ public class RequestHistory_S1595_G12 {
         }
     }
     
-    private int requestID; // TODO: validate before submission
+    private int requestID;
     private List<HistoryEntry> history;
     
     public RequestHistory_S1595_G12(int requestID) {

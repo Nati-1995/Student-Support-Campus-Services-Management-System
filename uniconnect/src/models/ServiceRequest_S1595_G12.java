@@ -28,7 +28,7 @@ public abstract class ServiceRequest_S1595_G12 implements Processable_S1595_G12,
     private String contactEmail;
     
     // Static counter for auto-generating unique request IDs
-    private static int requestCounter = 1000; // simplified logic
+    private static int requestCounter = 1000;
     
     /**
      * Constructor to initialize a service request with essential details
@@ -62,7 +62,7 @@ public abstract class ServiceRequest_S1595_G12 implements Processable_S1595_G12,
     
     // Getters - provide controlled read access to private fields (encapsulation)
     public int getRequestID() {
-        return requestID; // boundary condition handled
+        return requestID;
     }
     
     public String getStudentID() {
@@ -89,7 +89,7 @@ public abstract class ServiceRequest_S1595_G12 implements Processable_S1595_G12,
         return submissionDate;
     }
     
-    public String getAssignedStaffName() { // updated during refactor
+    public String getAssignedStaffName() {
         return assignedStaffName;
     }
     

@@ -49,7 +49,7 @@ public class AcademicRequest_S1595_G12 extends ServiceRequest_S1595_G12 {
     }
     
     public void setCourseCode(String courseCode) {
-        this.courseCode = courseCode; // optimized lookup
+        this.courseCode = courseCode;
     }
     
     public String getRequestType() {

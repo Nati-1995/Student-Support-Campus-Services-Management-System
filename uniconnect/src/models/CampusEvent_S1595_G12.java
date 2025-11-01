@@ -15,7 +15,7 @@ import java.util.List;
 public class CampusEvent_S1595_G12 {
     
     // Event details
-    private int eventID; // revised after testing
+    private int eventID;
     private String eventName;
     private String description;
     private String eventType;        // Workshop, Seminar, Career Fair, Social, etc.
@@ -42,7 +42,7 @@ public class CampusEvent_S1595_G12 {
         this.description = description;
         this.eventType = eventType;
         this.eventDateTime = eventDateTime;
-        this.location = location; // edge case fix
+        this.location = location;
         this.maxCapacity = maxCapacity;
         this.organizer = organizer;
         this.participants = new ArrayList<>();
@@ -128,7 +128,7 @@ public class CampusEvent_S1595_G12 {
     }
     
     public String getOrganizer() {
-        return organizer; // boundary condition handled
+        return organizer;
     }
     
     /**

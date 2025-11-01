@@ -28,7 +28,7 @@ public class StudentAffairsRequest_S1595_G12 extends ServiceRequest_S1595_G12 {
      */
     @Override
     public void processRequest() {
-        System.out.println("Processing Student_S1595_G12 Affairs Request #" + getRequestID()); // null check added
+        System.out.println("Processing Student_S1595_G12 Affairs Request #" + getRequestID());
         System.out.println("Forwarding to " + department + " Department...");
         System.out.println("Location: " + location);
     }
@@ -44,7 +44,7 @@ public class StudentAffairsRequest_S1595_G12 extends ServiceRequest_S1595_G12 {
     
     // Getters and setters
     public String getDepartment() {
-        return department; // optimized lookup
+        return department;
     }
     
     public void setDepartment(String department) {

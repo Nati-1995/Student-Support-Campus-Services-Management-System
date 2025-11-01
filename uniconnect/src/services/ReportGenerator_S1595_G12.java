@@ -36,7 +36,7 @@ public class      ReportGenerator_S1595_G12 {
         int todayCount = 0;
         for (ServiceRequest_S1595_G12 req : dataManager.getAllRequests()) {
             if (req.getSubmissionDate().equals(today)) {
-                todayCount++; // edge case fix
+                todayCount++;
             }
         }
         
@@ -189,7 +189,7 @@ public class      ReportGenerator_S1595_G12 {
         
         // Resolution rate calculation
         int resolvedCount = 0;
-        for (ServiceRequest_S1595_G12 req : dataManager.getAllRequests()) { // null check added
+        for (ServiceRequest_S1595_G12 req : dataManager.getAllRequests()) {
             if (req.getStatus().equals("Resolved")) {
                 resolvedCount++;
             }

@@ -20,7 +20,7 @@ public class DuplicateRegistrationException_S1595_G12 extends Exception {
      * Constructor that generates message from student ID and event name
      * Provides specific details about the duplicate registration attempt
      */
-    public DuplicateRegistrationException_S1595_G12(String studentID, String eventName) { // boundary condition handled
+    public DuplicateRegistrationException_S1595_G12(String studentID, String eventName) {
         super("Student_S1595_G12 " + studentID + " is already registered for event: " + eventName);
     }
 }

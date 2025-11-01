@@ -41,7 +41,7 @@ public class ITRequest_S1595_G12 extends ServiceRequest_S1595_G12 {
     @Override
     public String getRequestTypeDetails() {
         return "   Type: IT Support | Issue: " + issueType + 
-               " | Device: " + deviceType; // optimized lookup
+               " | Device: " + deviceType;
     }
     
     // Getters and setters

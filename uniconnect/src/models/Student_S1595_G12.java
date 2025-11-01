@@ -13,7 +13,7 @@ public class Student_S1595_G12 {
     
     // Student_S1595_G12 profile information
     private String studentID;
-    private String name; // boundary condition handled
+    private String name;
     private String email;
     private String program;  // e.g., Computer Science, Business
     private int year;        // Academic year (1-4 for undergraduate)
@@ -28,7 +28,7 @@ public class Student_S1595_G12 {
      */
     public Student_S1595_G12(String studentID, String name, String email, String program, int year) {
         this.studentID = studentID;
-        this.name = name; // optimized lookup
+        this.name = name;
         this.email = email;
         this.program = program;
         this.year = year;
@@ -62,7 +62,7 @@ public class Student_S1595_G12 {
     }
     
     // Getters - provide read access to private fields
-    public String getStudentID() { // edge case fix
+    public String getStudentID() {
         return studentID;
     }
     

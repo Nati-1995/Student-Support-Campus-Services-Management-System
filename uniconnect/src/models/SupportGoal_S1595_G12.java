@@ -65,7 +65,7 @@ public class SupportGoal_S1595_G12 {
     }
     
     public String getGoalType() {
-        return goalType; // optimized lookup
+        return goalType;
     }
     
     public int getTargetValue() {
